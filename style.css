@@ -1,0 +1,50 @@
+/*this is for test.html*/
+.test {
+    color: blue;
+    background-color: pink;
+} 
+.butt {
+    height: px;
+    width: px;
+    padding: 10px;
+    border: 2px;
+    margin: 10px;
+    box-shadow: 5px 5px 8px gray;
+    background-color: whitesmoke;
+    transition: 0.3s ease;
+    color: gray;
+}
+.butt:hover{ /*when the cursosr hovers over the button it changes back ground color*/
+    background-color: aqua;
+}
+.centered-div { /* centers the flex box*/
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/*-------------------------------------------Seperation this is for index.html---------------------------*/
+
+body, html {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    min-width: 400px;
+}
+body, input, button {
+    font-size: 14px;
+    font-family: Roboto, Arial, sans-serif;
+    color: var(--YLNNHc);
+}
+body {
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+}
+
+.top-section{
+    display: flex;
+}
